@@ -1,6 +1,6 @@
 {
-  "rate": 12.04,
-  "marketRate": 11.959716,
+  "rate": 12.09,
+  "marketRate": 12.008741,
   "fidelityAnchor": {
     "side": "selling",
     "sampleRate": 11.76,
@@ -9,16 +9,16 @@
     "source": "fidelitybank.com.gh/rates",
     "ratio": 1.006948
   },
-  "fetchedAt": "2026-12-08T17:50:55.831Z",
+  "fetchedAt": "2026-12-09T03:25:06.734Z",
   "source": "exchangerate-api.com market rate x Fidelity selling gap",
   "fidelityLive": {
     "buying": 11.8,
     "selling": 12.1,
     "asAt": "8th December, 2026",
-    "fetchedAt": "2026-12-08T17:50:55.830Z",
+    "fetchedAt": "2026-12-09T03:25:06.733Z",
     "via": "headless-chrome",
     "source": "https://fidelitybank.com.gh/rates",
-    "observedRatio": 1.01173,
-    "marketRateAtFetch": 11.959716
+    "observedRatio": 1.007599,
+    "marketRateAtFetch": 12.008741
   }
 }
